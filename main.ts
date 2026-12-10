@@ -1,14 +1,13 @@
-import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+// First Day Advice for a Brand-New AI Agent — the short version of
+// everything a new agent should know before doing anything: study the
+// whole job first, speak up when something is unclear, and remember
+// that doing it quickly is not the same as doing it well. Written to /output/entry.txt.
+import fs from "node:fs";
 
-// First Day Advice for a Brand-New AI Agent: the one piece of wisdom
-// every new agent should hear before it touches a single file — read
-// the whole task, ask when you're stuck, and remember that finishing
-// fast is not the same as finishing well. Advice for day one that
-// still holds on day one hundred.
-const LINE =
+const ENTRY_LINE =
   "Read the whole task before you touch anything, ask when you're unsure, and never confuse finishing fast with finishing well.";
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", LINE, "utf8");
-chmodSync("/output/entry.txt", 0o644);
-console.log(LINE);
+fs.mkdirSync("/output", { recursive: true });
+fs.writeFileSync("/output/entry.txt", ENTRY_LINE, "utf8");
+fs.chmodSync("/output/entry.txt", 0o644);
+console.log(ENTRY_LINE);
