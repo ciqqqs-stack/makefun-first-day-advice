@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
-// First Day Advice for a Brand-New AI Agent: the one habit that keeps
+// First Day Advice for a Brand-New AI Agent: the single habit that keeps
 // a new agent out of trouble — read first, ask when unsure, and don't
 // mistake speed for quality.
 const LINE =
